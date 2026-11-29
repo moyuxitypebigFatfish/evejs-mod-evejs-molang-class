@@ -5,7 +5,7 @@
     "name": "神秘大肥鱼"
   },
   "category": "玩法",
-  "changelog": "兼容261125.3/ 261126.2",
+  "changelog": "修复了一些已知问题",
   "conflicts": [],
   "delisted": false,
   "description": "在单机服里新增一艘米玛塔尔掠夺舰「魔狼级」（typeID 91901，克隆自恶狼级），与原版恶狼级并存。服务端启动时内存注入 itemTypes/shipTypes/typeDogma/shipDogmaAttributes；首次启动自动调用 tools/patch-client.js 给客户端打补丁（客户端需未运行），之后按 client-patched.json 跳过；客户端补丁写 types/typedogma/dogmaeffects/typelist/本地化/infobubbles/涂装，可 --restore 一键还原。",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-molang-class/releases/download/v1.0.11/evejs-molang-class-1.0.11.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-molang-class/releases/download/v1.0.14/evejs-molang-class-1.0.14.zip"
     }
   ],
   "evejsVersions": [
@@ -25,18 +25,18 @@
   "highlights": [],
   "history": [],
   "id": "evejs-molang-class",
-  "publishedAt": "2026-11-28",
+  "publishedAt": "2026-11-29",
   "readme": [
     "新增一艘**米玛塔尔掠夺舰「魔狼级」**，与原来的恶狼级并存。typeID `91901`，克隆自恶狼级 `28665`。"
   ],
   "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
   "requiresRestart": true,
-  "sha256": "789427bf15013ad789c7a5a2eaa8a2b507e766eaae62b32f19a413f61d5133ec",
+  "sha256": "ebe824ebfed60be3413fc7866fe75270d9a05c8ecb6b73f8b54e7bfbedf59737",
   "shots": [
     "shots/01-机库双船.png",
     "shots/02-特性.jpg"
   ],
-  "sizeBytes": 294103,
+  "sizeBytes": 295496,
   "tags": [
     "舰船",
     "掠夺舰",
@@ -44,5 +44,5 @@
     "新船",
     "魔狼级"
   ],
-  "version": "1.0.11"
+  "version": "1.0.14"
 }
